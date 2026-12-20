@@ -1,0 +1,64 @@
+:root {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #263238;
+  background: #F5F7FA;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --sidebar: #172B4D;
+  --page: #F5F7FA;
+  --card: #FFFFFF;
+  --primary: #0F8B8D;
+  --highlight: #F4A261;
+  --success: #2E9D69;
+  --danger: #D9534F;
+  --text: #263238;
+  --muted: #74818A;
+  --border: #E5E9ED;
+  --status-applied: #F4A261;
+  --status-review: #5B87A4;
+  --status-interview: #0F8B8D;
+  --status-selected: #2E9D69;
+  --status-rejected: #D9534F;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--page);
+}
+
+button,
+a {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid rgba(15, 139, 141, 0.38);
+  outline-offset: 3px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  color: #fff;
+  background: var(--primary);
+}
